@@ -394,8 +394,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📞 Contact
 
-For questions or suggestions, please open an issue in the repository.
+Contact to Suchitra Kumar Sahoo || Mobile No: 8658871121
 
----
-
-**Note**: This project is designed for educational and portfolio purposes. The synthetic dataset may not reflect real-world patterns accurately. For production use, replace with real customer data and implement proper data governance practices.
+Thank You :)
+Happy Coding
